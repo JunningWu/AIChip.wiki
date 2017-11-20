@@ -6,6 +6,8 @@ https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6
 
 Stanford University School of Engineering
 
+## Syllabus
+http://web.stanford.edu/class/cs224n/syllabus.html
 
 Natural language processing (NLP) deals with the key artificial intelligence technology of understanding complex human language communication. This lecture series provides a thorough introduction to the cutting-edge research in deep learning applied to NLP, an approach that has recently obtained very high performance across many different NLP tasks including question answering and machine translation.
 
