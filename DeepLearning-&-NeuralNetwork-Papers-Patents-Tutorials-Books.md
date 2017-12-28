@@ -52,7 +52,13 @@ Link: https://sites.google.com/site/deeplearningcvpr2014/
 
 Organizers:Graham Taylor (University of Guelph),Marc’Aurelio Ranzato (Facebook),Honglak Lee (University of Michigan)
 
+## 2013
 
+ICML2013- Deep Learning
+
+Yann Lecun, Marc’Aurelio Ranzato
+
+Tutorial slides: http://www.cs.nyu.edu/~yann/talks/lecun-ranzato-icml2013.pdf
 
 
 # Online Books
