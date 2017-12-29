@@ -38,6 +38,21 @@
 [HW][MICRO2017]015-**DeftNN: Addressing Bottlenecks for DNN Execution on GPUs via Synapse Vector Elimination and Near-compute Data Fission**,Parker Hill:University of Michigan; Animesh Jain:University of Michigan; Mason Hill:University of Nevada, Las Vegas; Babak Zamirai:University of Michigan; Chang-Hong Hsu:University of Michigan; Michael Laurenzano:University of Michigan; Scott Mahlke:University of Michigan; Lingjia Tang:University of Michigan; Jason Mars:University of Michigan.
 
 
+[HW][ISSCC2017]016-**A 2.9TOPS/W Deep Convolutional Neural Network SoC in FD-SOI 28nm for Intelligent Embedded Systems**,G. Desoli1, N. Chawla2, T. Boesch3, S-P. Singh2, E. Guidetti1, F. De Ambroggi4, T. Majo1,P. Zambotti4, M. Ayodhyawasi2, H. Singh2, N. Aggarwal2;1STMicroelectronics, Cornaredo, Italy; 2STMicroelectronics, Greater Noida, India;3STMicroelectronics, Geneva, Switzerland; 4STMicroelectronics, Agrate Brianza, Italy
+
+[HW][ISSCC2017]017-**DNPU: An 8.1TOPS/W Reconfigurable CNN-RNN Processor for General-Purpose Deep Neural Networks**,D. Shin, J. Lee, J. Lee, H-J. Yoo, KAIST, Daejeon, Korea
+
+[HW][ISSCC2017]018-**A 28nm SoC with a 1.2GHz 568nJ/Prediction Sparse Deep-Neural-Network Engine with >0.1 Timing Error Rate Tolerance for IoT Applications**,P. N. Whatmough, S. K. Lee, H. Lee, S. Rama, D. Brooks, G-Y. Wei;Harvard University, Cambridge, MA
+
+
+[HW][ISSCC2017]019-**A Scalable Speech Recognizer with Deep-Neural-Network Acoustic Models and Voice-Activated Power Gating**,M. Price, J. Glass, A. Chandrakasan,Massachusetts Institute of Technology, Cambridge, MA
+
+[HW][ISSCC2017]020-**ENVISION: A 0.26-to-10TOPS/W Subword-Parallel Computational Accuracy-Voltage-Frequency-Scalable Convolutional Neural Network Processor in 28nm FDSOI**,B. Moons, R. Uytterhoeven, W. Dehaene, M. Verhelst, KU Leuven, Leuven, Belgium
+
+[HW][ISSCC2017]021-**A 0.62mW Ultra-Low-Power Convolutional-Neural-Network Face-Recognition Processor and a CIS Integrated with Always-On Haar-Like Face Detector**,K. Bong, S. Choi, C. Kim, S. Kang, Y. Kim, H-J. Yoo, KAIST, Daejeon, Korea
+
+[HW][ISSCC2017]
+
 ## 2016
 
 
