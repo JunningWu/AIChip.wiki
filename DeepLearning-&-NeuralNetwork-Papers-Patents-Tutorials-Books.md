@@ -96,6 +96,11 @@
 
 [HW][FPGA2017]042-**Learning Convolutional Neural Networks for Data-Flow Graph Mapping on Spatial Programmable Architectures**;Shouyi Yin, Dajiang Liu, Lifeng Sun, Xinhan Lin, Leibo Liu, Shaojun Wei;Tsinghua Universit
 
+[SW][ASPLOS2017]043-**Optimizing CNNs on Multicores for Scalability, Performance and Goodput**, Samyam Rajbhandari (The Ohio State University); Yuxiong He (Microsoft Research); Olatunji Ruwase (Microsoft Research); Michael Carbin (Microsoft Research); Trishul Ochilimbi (Microsoft Research)
+
+[SW][ASPLOS2017]044-**SC-DCNN: Highly-Scalable Deep Convolutional Neural Network using Stochastic Computing**, Ao Ren (Syracuse University); Ji Li (University of Southern California); Zhe Li (Syracuse University); Caiwen Ding (Syracuse University); Xuehai Qian (University of Southern California); Qinru Qiu (Syracuse University); Bo Yuan (The City College of New York); Yanzhi Wang (Syracuse University)
+
+
 
 ## 2016
 
