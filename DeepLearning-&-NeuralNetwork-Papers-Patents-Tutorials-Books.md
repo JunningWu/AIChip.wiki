@@ -4,13 +4,15 @@
 
 ## 2017
 
+**ISCA2017-6; HPCA2017-3; MICRO2017-6; ISSCC2017-8; HotChips2017-5; FPGA2017-14;**
+
 [HW][aXriv2017]001-**Efﬁcient Processing of Deep Neural Networks: A Tutorial and Survey**, Vivienne Sze, Yu-Hsin Chen, Tien-Ju Yang, Joel Emer, https://arxiv.org/pdf/1703.09039.pdf
 
 [HW][ISCA2017]002-**In-Datacenter Performance Analysis of a Tensor Processing Unit**, Norman P. Jouppi, Cliff Young, Nishant Patil, David Patterson, https://arxiv.org/pdf/1704.04760
 
 [HW][ISCA2017]003-**SCALEDEEP: A Scalable Compute Architecture for Learning and Evaluating Deep Networks**, Swagath Venkataramani§, Ashish Ranjan§, Sasikanth Avancha‡, Ashok Jagannathan‡, Anand Raghunathan§, Subarno Banerjee‡, Dipankar Das‡, Ajaya Durg‡, Dheemanth Nagaraj‡, Bharat Kaul‡, and Pradeep Dubey‡ (§ School of ECE, Purdue University, ‡ Parallel Computing Lab, Intel Corporation)
 
-[HW][ISCA2017]004-SCNN: An Accelerator for Compressed-sparse Convolutional Neural Networks, Angshuman Parashar†, Minsoo Rhu†, Anurag Mukkara‡, Antonio Puglielli∗, Rangharajan Venkatesan†, Brucek Khailany†, Joel Emer†‡, Stephen W. Keckler†, and William J. Dally†⋄ (NVIDIA† Massachusetts Institute of Technology‡ UC-Berkeley∗ Stanford University⋄)
+[HW][ISCA2017]004-**SCNN: An Accelerator for Compressed-sparse Convolutional Neural Networks**, Angshuman Parashar†, Minsoo Rhu†, Anurag Mukkara‡, Antonio Puglielli∗, Rangharajan Venkatesan†, Brucek Khailany†, Joel Emer†‡, Stephen W. Keckler†, and William J. Dally†⋄ (NVIDIA† Massachusetts Institute of Technology‡ UC-Berkeley∗ Stanford University⋄)
 
 [HW][ISCA2017]005-**Maximizing CNN Accelerator Efficiency Through Resource Partitioning**, Yongming Shen, Michael Ferdman, Peter Milder (Stony Brook University)
 
@@ -65,6 +67,34 @@
 
 [HW][HotChips2017]028-**Microsoft Announces Project Brainwave To Take On Google’s AI Hardware Lead**, https://www.forbes.com/sites/aarontilley/2017/08/22/microsoft-project-brainwave-ai-hardware-google/#6ce0745370df
 
+
+[HW][FPGA2017]029-**Accelerating Binarized Convolutional Neural Networks with Software-Programmable FPGAs**,Ritchie Zhao1, Weinan Song1, Wentao Zhang1, Tianwei Xing2, Jeng-Hau Lin3, Mani Srivastava2, Rajesh Gupta3, Zhiru Zhang1;1Cornell University, 2UCLA, 3UCSD
+
+[HW][FPGA2017]030-**Improving the Performance of OpenCL-based FPGA Accelerator for Convolutional Neural Network**,Jialiang Zhang and Jing Li,UW-Madison
+
+[HW][FPGA2017]031-**Frequency Domain Acceleration of Convolutional Neural Networks on CPU-FPGA Shared Memory System**,Chi Zhang and Viktor Prasanna,USC
+
+[HW][FPGA2017]032-**Optimizing Loop Operation and Dataflow in FPGA Acceleration of Deep Convolutional Neural Networks**, Yufei Ma, Yu Cao, Sarma Vrudhula, Jae-sun Seo,Arizona State University
+
+[HW][FPGA2017]033-**An OpenCL Deep Learning Accelerator on Arria 10 (Best Paper Candidate)**,Utku Aydonat, Shane O'Connell, Davor Capalija, Andrew Ling, Gordon Chiu,Intel
+
+[HW][FPGA2017]034-**FINN: A Framework for Fast, Scalable Binarized Neural Network Inference**,Yaman Umuroglu1,2, Nicholas J. Fraser1,3, Giulio Gambardella1, Michaela Blott1, Philip Leong3, Magnus Jahre2, Kees Vissers1;1Xilinx Research Labs, 2Norwegian University of Science and Technology, 3University of Sydney
+
+[HW][FPGA2017]035-**ESE: Efficient Speech Recognition Engine with Sparse LSTM on FPGA (Best Paper Award)**;Song Han1, Junlong Kang2, Huizi Mao1, Yiming Hu3, Xin Li2, Yubin Li2, Dongliang Xie2, Hong Luo2, Song Yao2, Yu Wang3, Huazhong Yang3, Bill Dally1;1Stanford University, 2DeePhi, 3Tsinghua University
+
+[HW][FPGA2017]036-**A Machine Learning Framework for FPGA Placement**,Gary Grewal, Shawki Areibi, Matthew Westrik, Ziad Abuowaimer, Betty Zhao;University of Guelph
+
+[HW][FPGA2017]037-**Storage-Efficient Batching for Minimizing Bandwidth of Fully-Connected Neural Network Layers**; Yongming Shen, Michael Ferdman, Peter Milder;Stony Brook University
+
+[HW][FPGA2017]038-**A Batch Normalization Free Binarized Convolutional Deep Neural Network on an FPGA**;hiroki nakahara1, Haruyoshi Yonekawa1, Hisashi Iwamoto2, Masato Motomura3;1Tokyo Institute of Technology, 2Poco a Poco Networks, 3Hokkaido University
+
+[HW][FPGA2017]039-**A 7.663-TOPS 8.2-W Energy-efficient FPGA Accelerator for Binary Convolutional Neural Networks**;Yixing Li1, Zichuan Liu2, Kai Xu1, Fengbo Ren1, Hao Yu2;1Arizona State University, 2Nanyang Technological University
+
+[HW][FPGA2017]040-**Stochastic-Based Multi-stage Streaming Realization of a Deep Convolutional Neural Network**;Mingjie Lin1 and Mohammed Alawad2;1University of Central Florida, 2UCF
+
+[HW][FPGA2017]041-**fpgaConvNet: Automated Mapping of Convolutional Neural Networks on FPGAs**;Stylianos Venieris and Christos Bouganis;Imperial College London
+
+[HW][FPGA2017]042-**Learning Convolutional Neural Networks for Data-Flow Graph Mapping on Spatial Programmable Architectures**;Shouyi Yin, Dajiang Liu, Lifeng Sun, Xinhan Lin, Leibo Liu, Shaojun Wei;Tsinghua Universit
 
 
 ## 2016
