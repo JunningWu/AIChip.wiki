@@ -4,9 +4,42 @@
 
 ## 2017
 
-001-Efﬁcient Processing of Deep Neural Networks: A Tutorial and Survey, Vivienne Sze, Yu-Hsin Chen, Tien-Ju Yang, Joel Emer, https://arxiv.org/pdf/1703.09039.pdf
+[HW][aXriv2017]001-**Efﬁcient Processing of Deep Neural Networks: A Tutorial and Survey**, Vivienne Sze, Yu-Hsin Chen, Tien-Ju Yang, Joel Emer, https://arxiv.org/pdf/1703.09039.pdf
 
-002-In-Datacenter Performance Analysis of a Tensor Processing Unit, Norman P. Jouppi, Cliff Young, Nishant Patil, David Patterson, https://arxiv.org/pdf/1704.04760
+[HW][ISCA2017]002-**In-Datacenter Performance Analysis of a Tensor Processing Unit**, Norman P. Jouppi, Cliff Young, Nishant Patil, David Patterson, https://arxiv.org/pdf/1704.04760
+
+[HW][ISCA2017]003-**SCALEDEEP: A Scalable Compute Architecture for Learning and Evaluating Deep Networks**, Swagath Venkataramani§, Ashish Ranjan§, Sasikanth Avancha‡, Ashok Jagannathan‡, Anand Raghunathan§, Subarno Banerjee‡, Dipankar Das‡, Ajaya Durg‡, Dheemanth Nagaraj‡, Bharat Kaul‡, and Pradeep Dubey‡ (§ School of ECE, Purdue University, ‡ Parallel Computing Lab, Intel Corporation)
+
+[HW][ISCA2017]004-SCNN: An Accelerator for Compressed-sparse Convolutional Neural Networks, Angshuman Parashar†, Minsoo Rhu†, Anurag Mukkara‡, Antonio Puglielli∗, Rangharajan Venkatesan†, Brucek Khailany†, Joel Emer†‡, Stephen W. Keckler†, and William J. Dally†⋄ (NVIDIA† Massachusetts Institute of Technology‡ UC-Berkeley∗ Stanford University⋄)
+
+[HW][ISCA2017]005-**Maximizing CNN Accelerator Efficiency Through Resource Partitioning**, Yongming Shen, Michael Ferdman, Peter Milder (Stony Brook University)
+
+[HW][ISCA2017]006-**Scalpel: Customizing DNN Pruning to the Underlying Hardware Parallelism**, Jiecao Yu1, Andrew Lukefahr1, David Palframan2, Ganesh Dasika2, Reetuparna Das1, Scott Mahlke1 (1 University of Michigan, 2 ARM)
+
+[HW][ISCA2017]007-**Understanding and Optimizing Asynchronous Low-Precision Stochastic Gradient Descent**, Christopher De Sa, Matthew Feldman, Christopher Ré, Kunle Olukotun (Departments of Electrical Engineering and Computer Science Stanford University)
+
+[HW][HPCA2017]008-**PipeLayer: A Pipelined ReRAM-Based Accelerator for Deep Learning**，Linghao Song, University of Pittsburgh，Xuehai Qian, University of Southern California，Hai Li, University of Pittsburgh，Yiran Chen, University of Pittsburgh
+
+[HW][HPCA2017]008-**FlexFlow: A Flexible Dataflow Accelerator Architecture for Convolutional Neural Networks**，Wenyan Lu, ICT,CAS，Guihai Yan, ICT,CAS，Jiajun Li, ICT,CAS，Shijun Gong, ICT,CAS，Yinhe Han, ICT,CAS，Xiaowei Li, ICT,CAS
+
+[HW][HPCA2017]009-**Towards Pervasive and User Satisfactory CNN across GPU Microarchitectures**，Mingcong Song, University of Florida，Yang Hu, University of Florida，Huixiang Chen, University of Florida，Tao Li, NSF/University of Florida
+
+
+[HW][MICRO2017]010-**UNFOLD: A Memory-Efficient Speech Recognizer Using On-The-Fly WFST Composition**,Reza Yazdani:Universitat Politecnica de Catalunya; Jose-Maria Arnau:Universitat Politecnica de Catalunya; Antonio Gonzalez:Universitat Politecnica de Catalunya
+
+[HW][MICRO2017]011-**IDEAL: Image DEnoising AcceLerator**,Mostafa Mahmoud:University of Toronto; Bojian Zheng:University of Toronto; Alberto Delmas Lascorz:University of Toronto; Felix Heide: Stanford University/Algolux; Jonathan Assouline: Algolux; Paul Boucher: Algolux; Emmanuel Onzon: Algolux;Andreas Moshovos:University of Toronto
+
+[HW][MICRO2017]012-**Scale-Out Acceleration for Machine Learning**,Jongse Park:Georgia Institute of Technology; Hardik Sharma:Georgia Institute of Technology; Divya Mahajan:Georgia Institute of Technology; Joon Kyung Kim:Georgia Institute of Technology; Hadi Esmaeilzadeh:University of California, San Diego
+
+[HW][MICRO2017]013-**Bit-Pragmatic Deep Neural Network Computing**,Jorge Albericio:NVIDIA; Patrick Judd:University of Toronto; Alberto Delmas:University of Toronto; Sayeh Sharify:University of Toronto; Gerard O'Leary:University of Toronto; Roman Genov:University of Toronto; Andreas Moshovos:University of Toronto
+
+[HW][MICRO2017]014-**CirCNN: Accelerating and Compressing Deep Neural Networks Using Block-Circulant Weight Matrices**,Caiwen Ding:Syracuse University; Siyu Liao:City University of New York. City College; Yanzhi Wang:Syracuse University;Zhe Li:Syracuse University; Ning Liu:Syracuse University; Youwei Zhuo:University of Southern California; Chao Wang:University of Southern California;Xuehai Qian:University of Southern California; Yu Bai:California State University Fullerton; Geng Yuan:Syracuse University; Xiaolong Ma:Syracuse University; Yipeng Zhang:Syracuse University; Jian Tang:Syracuse University; Qinru Qiu:Syracuse University; Xue Lin:Northeastern University; Bo Yuan:City University of New York. City College
+
+[HW][MICRO2017]015-**DeftNN: Addressing Bottlenecks for DNN Execution on GPUs via Synapse Vector Elimination and Near-compute Data Fission**,Parker Hill:University of Michigan; Animesh Jain:University of Michigan; Mason Hill:University of Nevada, Las Vegas; Babak Zamirai:University of Michigan; Chang-Hong Hsu:University of Michigan; Michael Laurenzano:University of Michigan; Scott Mahlke:University of Michigan; Lingjia Tang:University of Michigan; Jason Mars:University of Michigan.
+
+
+## 2016
+
 
 ## 2015
 
@@ -20,17 +53,17 @@
 
 ## 2015
 
-001-Ross, J., Jouppi, N., Phelps, A., Young, C., Norrie, T., Thorson, G., Luu, D., 2015. Neural Network Processor, Patent Application No. 62/164,931.
+001-Ross, J., Jouppi, N., Phelps, A., Young, C., Norrie, T., Thorson, G., Luu, D., 2015. **Neural Network Processor**, Patent Application No. 62/164,931.
 
-002-Ross, J., Phelps, A., 2015. Computing Convolutions Using a Neural Network Processor, , Patent Application No. 62/164,902.
+002-Ross, J., Phelps, A., 2015. **Computing Convolutions Using a Neural Network Processor**, , Patent Application No. 62/164,902.
 
-003-Ross, J., 2015. Prefetching Weights for a Neural Network Processor, Patent Application No. 62/164,981.
+003-Ross, J., 2015. **Prefetching Weights for a Neural Network Processo**r, Patent Application No. 62/164,981.
 
-004-Ross, J., Thorson, G., 2015. Rotating Data for Neural Network Computations,Patent Application No. 62/164,908.
+004-Ross, J., Thorson, G., 2015. **Rotating Data for Neural Network Computations**,Patent Application No. 62/164,908.
 
-005-Thorson, G., Clark, C., Luu, D., 2015. Vector Computation Unit in a Neural Network Processor, Patent Application No. 62/165,022.
+005-Thorson, G., Clark, C., Luu, D., 2015. **Vector Computation Unit in a Neural Network Processor**, Patent Application No. 62/165,022.
 
-006-Young, C., 2015. Batch Processing in a Neural Network Processor, Patent Application No. 62/165,020.
+006-Young, C., 2015. **Batch Processing in a Neural Network Processor**, Patent Application No. 62/165,020.
 
 
 # Tutorial
