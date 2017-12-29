@@ -51,7 +51,21 @@
 
 [HW][ISSCC2017]021-**A 0.62mW Ultra-Low-Power Convolutional-Neural-Network Face-Recognition Processor and a CIS Integrated with Always-On Haar-Like Face Detector**,K. Bong, S. Choi, C. Kim, S. Kang, Y. Kim, H-J. Yoo, KAIST, Daejeon, Korea
 
-[HW][ISSCC2017]
+[HW][ISSCC2017]022-**A 288μW Programmable Deep-Learning Processor with 270KB On-Chip Weight Storage Using Non-Uniform Memory Hierarchy for Mobile Intelligence**,S. Bang1, J. Wang1, Z. Li1, C. Gao1, Y. Kim1,2, Q. Dong1, Y-P. Chen1, L. Fick1, X. Sun1,R. Dreslinski1, T. Mudge1, H. S. Kim1, D. Blaauw1, D. Sylvester1;1University of Michigan, Ann Arbor, MI; 2CubeWorks, Ann Arbor, MI
+
+[HW][ISSCC2017]023-**A 135mW Fully Integrated Data Processor for Next-Generation Sequencing**,Y-C. Wu1, J-H. Hung2, C-H. Yang1,2, 1National Taiwan University, Taipei, Taiwan,2National Chiao Tung University, Hsinchu, Taiwan
+
+[HW][HotChips2017]024-**Microsoft Leverages FPGAs for Real-Time AI**,https://www.designnews.com/electronics-test/microsoft-leverages-fpgas-real-time-ai/99071007157383
+
+[HW][HotChips2017]025-**Microsoft Unveils Real-Time AI for Azure**,http://www.technewsworld.com/story/84762.html
+
+[HW][HotChips2017]026-**Google Fellow: Neural Nets Need Optimized Hardware**,http://www.eetimes.com/document.asp?doc_id=1332185
+
+[HW][HotChips2017]027-**An Early Look at Baidu’s Custom AI and Analytics Processor**, https://www.nextplatform.com/2017/08/22/first-look-baidus-custom-ai-analytics-processor/
+
+[HW][HotChips2017]028-**Microsoft Announces Project Brainwave To Take On Google’s AI Hardware Lead**, https://www.forbes.com/sites/aarontilley/2017/08/22/microsoft-project-brainwave-ai-hardware-google/#6ce0745370df
+
+
 
 ## 2016
 
