@@ -3,8 +3,11 @@
 # 论文：
 
 ## 2018
+
 [SW][ASPLOS]001-**Bridging the Gap Between Neural Networks and Neuromorphic Hardware with A Neural Network Compiler**,Yu Ji (Tsinghua University); YouHui Zhang (Tsinghua University); WenGuang Chen (Tsinghua University); Yuan Xie (UCSB).
+
 [SW][ASPLOS]002-**MAERI: Enabling Flexible Dataflow Mapping over DNN Accelerators via Reconfigurable Interconnects**,Hyoukjun Kwon (Georgia Institute of Technology); Ananda Samajdar (Georgia Institute of Technology); Tushar Krishna (Georgia Institute of Technology).
+
 [SW][ASPLOS]003-**VIBNN: Hardware Acceleration of Bayesian Neural Networks**,Ruizhe Cai (Syracuse University); Ao Ren (Syracuse University); Ning Liu (Syracuse University); Caiwen Ding (Syracuse University); Luhao Wang (University of Southern California); Xuehai Qian (University of Southern California); Massoud Pedram (University of Southern California); Yanzhi Wang (Syracuse University).
 
 
