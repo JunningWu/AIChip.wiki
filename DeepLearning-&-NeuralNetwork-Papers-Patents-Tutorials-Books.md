@@ -10,6 +10,16 @@
 
 [SW][ASPLOS]003-**VIBNN: Hardware Acceleration of Bayesian Neural Networks**,Ruizhe Cai (Syracuse University); Ao Ren (Syracuse University); Ning Liu (Syracuse University); Caiwen Ding (Syracuse University); Luhao Wang (University of Southern California); Xuehai Qian (University of Southern California); Massoud Pedram (University of Southern California); Yanzhi Wang (Syracuse University).
 
+[HW][HPCA]004-**Making Memristive Neural Network Accelerators Reliable**,Ben Feinberg, Shibo Wang, Engin Ipek (University of Rochester).
+
+[HW][HPCA]005-**Towards Efficient Microarchitectural Design for Accelerating Unsupervised GAN-based Deep Learning**,Mingcong Song, Jiaqi Zhang, Huixiang Chen, Tao Li (University of Florida).
+
+[HW][HPCA]006-**Compressing DMA Engine: Leveraging Activation Sparsity for Training Deep Neural Networks**,Minsoo Rhu (POSTECH), Mike O'Connor (NVIDIA / UT-Austin), Niladrish Chatterjee (NVIDIA), Jeff Pool (NVIDIA), Youngeun Kwon (POSTECH), Steve Keckler (NVIDIA).
+
+[HW][HPCA]007-**In-situ AI: Towards Autonomous and Incremental Deep Learning for IoT Systems**,Mingcong Song (University of Florida), Kan Zhong (University of Florida/Chongqing University), Jiaqi Zhang, Yang Hu (University of Florida), Duo Liu (Chongqing University), Weigong Zhang, Jing Wang (Capital Normal University), Tao Li (University of Florida).
+
+
+
 
 ## 2017
 
