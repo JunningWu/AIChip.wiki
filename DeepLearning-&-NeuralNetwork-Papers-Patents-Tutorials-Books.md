@@ -18,6 +18,9 @@
 
 [HW][HPCA]007-**In-situ AI: Towards Autonomous and Incremental Deep Learning for IoT Systems**,Mingcong Song (University of Florida), Kan Zhong (University of Florida/Chongqing University), Jiaqi Zhang, Yang Hu (University of Florida), Duo Liu (Chongqing University), Weigong Zhang, Jing Wang (Capital Normal University), Tao Li (University of Florida).
 
+[HW][HPCA]008-**Applied Machine Learning at Facebook: A Datacenter Infrastructure Perspective**,Kim Hazelwood, Sarah Bird, David Brooks, Soumith Chintala, Utku Diril, Dmytro Dzhulgakov, Mohamed Fawzy, Bill Jia, Yangqing Jia, Aditya Kalro, James Law, Kevin Lee, Jason Lu, Pieter Noordhuis, Misha Smelyanskiy, Liang Xiong, and Xiaodong Wang (Facebook)
+
+
 
 
 
