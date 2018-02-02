@@ -20,6 +20,28 @@
 
 [HW][HPCA]008-**Applied Machine Learning at Facebook: A Datacenter Infrastructure Perspective**,Kim Hazelwood, Sarah Bird, David Brooks, Soumith Chintala, Utku Diril, Dmytro Dzhulgakov, Mohamed Fawzy, Bill Jia, Yangqing Jia, Aditya Kalro, James Law, Kevin Lee, Jason Lu, Pieter Noordhuis, Misha Smelyanskiy, Liang Xiong, and Xiaodong Wang (Facebook)
 
+[HW][ISSCC]009-**A Shift Towards Edge Machine-Learning Processing**,O. Temam, Google, Paris, France.
+
+[HW][ISSCC]010-**QUEST: A 7.49TOPS Multi-Purpose Log-Quantized DNN Inference Engine Stacked on 96MB 3D SRAM Using Inductive-Coupling Technology in 40nm CMOS**;K. Ueyoshi1, K. Ando1, K. Hirose1, S. Takamaeda-Yamazaki1, J. Kadomoto2, T. Miyata2,M. Hamada2, T. Kuroda2, M. Motomura1;1Hokkaido University, Sapporo, Japan;2Keio University, Yokohama, Japan
+
+[HW][ISSCC]011-**UNPU: A 50.6TOPS/W Unified Deep Neural Network Accelerator with 1b-to-16b Fully-Variable Weight Bit-Precision**,J. Lee, C. Kim, S. Kang, D. Shin, S. Kim, H-J. Yoo, KAIST, Daejeon, Korea
+
+[HW][ISSCC]012-**A 9.02mW CNN-Stereo-Based Real-Time 3D Hand-Gesture Recognition Processor for Smart Mobile Devices**,S. Choi, J. Lee, K. Lee, H-J. Yoo, KAIST, Daejeon, Korea
+
+[HW][ISSCC]013-**An Always-On 3.8μJ/86% CIFAR-10 Mixed-Signal Binary CNN Processor with All Memory on Chip in 28nm CMOS**
+D. Bankman1, L. Yang1, B. Moons2, M. Verhelst2, B. Murmann1;1Stanford University, Stanford, CA;2KU Leuven, Leuven, Belgium
+
+[HW][ISSCC]014-**A 1μW Voice Activity Detector Using Analog Feature Extraction and Digital Deep Neural Network**,M. Yang, C-H. Yeh, Y. Zhou, J. P. Cerqueira, A. A. Lazar, M. Seok,Columbia University, New York, NY
+
+[HW][ISSCC]015-**Conv-RAM: An Energy-Efficient SRAM with Embedded Convolution Computation for Low-Power CNN-Based Machine Learning Applications**,A. Biswas, A. P. Chandrakasan;Massachusetts Institute of Technology, Cambridge, MA
+
+[HW][ISSCC]016-**A 42pJ/Decision 3.12TOPS/W Robust In-Memory Machine Learning Classifier with On-Chip Training**,S. K. Gonugondla, M. Kang, N. Shanbhag,University of Illinois, Urbana-Champaign, IL
+
+[HW][ISSCC]017-**Brain-Inspired Computing Exploiting Carbon Nanotube FETs and Resistive RAM: Hyperdimensional Computing Case Study**,T. F. Wu1, H. Li1, P-C. Huang2, A. Rahimi2, J. M. Rabaey2, P. Wong1, M. M. Shulaker3, S. Mitra1;1Stanford University, Stanford, CA;2University of California, Berkeley, Berkeley, CA;3Massachusetts Institute of Technology, Cambridge, MA
+
+[HW][ISSCC]018-**A 65nm 1Mb Nonvolatile Computing-in-Memory ReRAM Macro with Sub-16ns Multiply-and-Accumulate for Binary DNN AI Edge Processors**;W-H. Chen, K-X. Li, W-Y. Lin, K-H. Hsu, P-Y. Li, C-H. Yang, C-X. Xue, E-Y. Yang, Y-K. Chen,Y-S. Chang, T-H. Hsu, Y-C. King, C-J. Lin, R-S. Liu, C-C. Hsieh, K-T. Tang, M-F. Chang;National Tsing Hua University, Hsinchu, Taiwan
+
+[HW][ISSCC]019-**A 65nm 4Kb Algorithm-Dependent Computing-in-Memory SRAM Unit-Macro with 2.3ns and 55.8TOPS/W Fully Parallel Product-Sum Operation for Binary DNN Edge Processors**;W-S. Khwa1,2, J-J. Chen1, J-F. Li1, X. Si3, E-Y. Yang1, X. Sun4, R. Liu4, P-Y. Chen4, Q. Li3,S. Yu4, M-F. Chang1;1National Tsing Hua University, Hsinchu, Taiwan;2TSMC, Hsinchu, Taiwan;3University of Electronic Science and Technology of China, Sichuan, China;4Arizona State University, Tempe, AZ
 
 
 
